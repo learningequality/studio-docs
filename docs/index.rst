@@ -34,5 +34,5 @@ While it is possible to install **Kolibri** and import channels without an activ
    add_content
    publish_channel
    share_channels
+   community_library
    appendix
-   

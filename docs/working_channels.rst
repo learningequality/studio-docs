@@ -3,7 +3,7 @@
 Explore channels on Kolibri Studio
 ##################################
 
-When you login to Kolibri Studio, you will be able to see Kolibri channels organized in 5 different tab views:
+When you login to Kolibri Studio, you will be able to see Kolibri channels organized in 6 different tab views:
 
 #. **My Channels** tab with the list of channels you created previously, that you can update with the new materials if necessary, and publish again.
 
@@ -11,7 +11,9 @@ When you login to Kolibri Studio, you will be able to see Kolibri channels organ
 
 #. **View-Only** tab for channels for which you received an invitation to view by other Kolibri Studio users, and can import content from.
 
-#. **Content Library** tab with channels that the Learning Equality team made available from publicly available source content.
+#. **Kolibri Library** tab with channels that the Learning Equality team made available from publicly available source content.
+
+#. **Community Library** tab with channels submitted by Kolibri community members and approved by reviewers. See :ref:`community_library`.
 
 #. **Collections** tab, where you can manage packages of multiple Studio channels associated with a unique token.
 
@@ -79,9 +81,10 @@ Provides information about:
 * token needed for import (use the |copyToClipboard| button)
 * type of resources channel contains (exercises, videos, HTML5 apps or documents)
 * number of resources and storage used
+* levels and categories of the resources
 * languages offered
 * content creators and license holders
-* preview of the topics included
+* preview of the folders included
 
 
 .. note:: You can download the channel summary in **PDF** and **CSV** formats. Click the **Download channel summary** button, select the format and save the file to your device.

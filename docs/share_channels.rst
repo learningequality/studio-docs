@@ -33,6 +33,18 @@ When you invite collaborators to view or edit channels, they will be notified on
    * Import resources from them in their own channels.
 
 
+.. _share_menu:
+
+Share menu
+==========
+
+Click the :guilabel:`SHARE` button in the channel toolbar to open the **Share** menu. It is available to channel editors, and to anyone viewing a published channel. The menu contains:
+
+#. **Submit to Community Library** - available only to editors of published channels that are not public in the Kolibri Library. See :ref:`community_library`.
+#. **Invite collaborators** - see above.
+#. **Share token** - available for published channels, opens the channel token to copy.
+
+
 Make channels available for import into Kolibri
 ===============================================
 
