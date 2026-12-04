@@ -7,9 +7,9 @@ Checklist with planning questions
 +----+-----------------------------------------------------------------------------+
 |    |Is there a set of curricular standards that the content should be aligned to?|
 +----+---------------+-------------------------------------------------------------+
-|    |How many main topics do you need? What are they?                             |
+|    |How many main folders do you need? What are they?                            |
 +----+---------------+-------------------------------------------------------------+
-|    |How many sub-topics do you need for each topic? What are they?               |
+|    |How many subfolders do you need for each folder? What are they?              |
 +----+---------------+-------------------------------------------------------------+
 |    |What areas of study are your learners focusing on?                           |
 +----+---------------+-------------------------------------------------------------+
@@ -22,7 +22,7 @@ Checklist with planning questions
 |    | Is there content you are planning to import into Kolibri?                   |
 |    | What file format is it in?                                                  |
 +----+---------------+-------------------------------------------------------------+
-|    | Have you planned out your topic tree structure before beginning to create   |
+|    | Have you planned out your folder tree structure before beginning to create  |
 |    | folders and import content into Kolibri?                                    |
 +----+---------------+-------------------------------------------------------------+
 |    | Before selecting content, have you thought about how the content will be    |

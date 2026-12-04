@@ -12,16 +12,16 @@ Public channels
 
 Kolibri application can serve content from several publicly available channels, which administrators may choose to import and use on devices in their facilities.
 
-   .. figure:: img/content-channels-logos.png
-      :alt: Some publicly available learning content that may be included in Kolibri.
+.. figure:: img/content-channels-logos.png
+   :alt: Some publicly available learning content that may be included in Kolibri.
 
-      Some publicly available learning content that may be included in Kolibri.
+   Some publicly available learning content that may be included in Kolibri.
 
 .. TODO - cross-link document with channels recommendation and feature details.
 
 `Khan Academy <https://www.khanacademy.org/>`_ - One of the most popular channels. Developed originally in US, focus is on primary and secondary maths. Additional selected topics in science, history and business.
 
-`CK-12 <https://www.CK12.org/>`_ - STEM content (Science, Technology & Maths) for secondary students and teachers.
+`CK-12 <https://www.ck12.org/>`_ - STEM content (Science, Technology & Maths) for secondary students and teachers.
 
 `TESSA <http://www.tessafrica.net/>`_ - Large bank of teacher resources for sub-Saharan Africa in Kiswahili, French, Arabic and English. Covers life skills, literacy, numeracy, science and social sciences, and arts (primary).
 
