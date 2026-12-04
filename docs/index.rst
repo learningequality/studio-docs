@@ -9,19 +9,19 @@ Kolibri runs in a local network (LAN), and serves the connected devices (compute
 
 While it is possible to install **Kolibri** and import channels without an active Internet connection, you need to to access the `Kolibri Studio <https://studio.learningequality.org>`_ online in order to start curating a new channel, or update an existing one with new learning materials.
 
-   .. figure:: img/kolibri-studio.png
-      :alt: Kolibri and Kolibri Studio content pipeline.
+.. figure:: img/kolibri-studio.png
+   :alt: Kolibri and Kolibri Studio content pipeline.
 
-      Kolibri and Kolibri Studio content pipeline.
+   Kolibri and Kolibri Studio content pipeline.
 
 
 **Introduction to Kolibri Studio (video)**
 
 ..  raw:: html
 
-    <iframe width="670" height="380" src="https://www.youtube-nocookie.com/embed/CCswYsMFn1I?rel=0&modestbranding=1&cc_load_policy=1&iv_load_policy=3" frameborder="0" allow="accelerometer; gyroscope" allowfullscreen></iframe><br /><br />
+    <iframe width="670" height="380" src="https://www.youtube-nocookie.com/embed/CCswYsMFn1I?rel=0&modestbranding=1&cc_load_policy=1&iv_load_policy=3" frameborder="0" allow="accelerometer; gyroscope" allowfullscreen></iframe>
 
-    Captions for the video are available in English, French and Arabic.      
+Captions for the video are available in English, French and Arabic.
 
 
 .. toctree::
@@ -34,5 +34,5 @@ While it is possible to install **Kolibri** and import channels without an activ
    add_content
    publish_channel
    share_channels
+   community_library
    appendix
-   

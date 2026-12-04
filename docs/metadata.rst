@@ -1,8 +1,8 @@
 .. _metadata:
 
 
-Kolibri Content Library metadata
-################################
+Kolibri Library metadata
+########################
 
 Learning activity
 =================
@@ -26,8 +26,8 @@ Level
 * Upper secondary
 * Tertiary
 * Specialized professional training
-* All levels -- foundational skills
-* All levels -- career skills			
+* All levels -- basic skills
+* All levels -- work skills			
 
 
 Category
@@ -97,9 +97,20 @@ Category
 Accessibility	
 =============
 
-* High contrast display for low vision (for HTML5 apps)	
-*	Captions or subtitles (for video or audio	files)	
-*	Sign language captions (for video or audio	files)	
-*	Audio description (for video or audio	files)		
-*	Alternative text description for images	(for PDF, EPUB, and HTML5 apps)
+*	Includes high contrast text for learners with low vision (for documents, HTML5 apps and H5P content)
+*	Includes captions or subtitles (for video and audio files)
+*	Includes sign language captions (for video files)
+*	Includes audio descriptions (for video files)
+*	Includes alternative text descriptions for images (for documents, exercises, HTML5 apps and H5P content)
 *	Tagged PDF (for PDF files)		
+
+
+Requirements
+============
+
+* Working with peers
+* Working with a teacher
+* Internet connection
+* Other software tools
+* Paper and pencil
+* Other supplies

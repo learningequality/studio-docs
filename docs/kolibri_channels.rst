@@ -12,10 +12,10 @@ Public channels
 
 Kolibri application can serve content from several publicly available channels, which administrators may choose to import and use on devices in their facilities.
 
-   .. figure:: img/content-channels-logos.png
-      :alt: Some publicly available learning content that may be included in Kolibri.
+.. figure:: img/content-channels-logos.png
+   :alt: Some publicly available learning content that may be included in Kolibri.
 
-      Some publicly available learning content that may be included in Kolibri.
+   Some publicly available learning content that may be included in Kolibri.
 
 .. TODO - cross-link document with channels recommendation and feature details.
 
