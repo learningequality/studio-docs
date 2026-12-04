@@ -1,8 +1,8 @@
 .. _metadata:
 
 
-Kolibri Content Library metadata
-################################
+Kolibri Library metadata
+########################
 
 Learning activity
 =================

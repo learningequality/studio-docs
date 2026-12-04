@@ -22,10 +22,10 @@ Resources that are incomplete are not published and are not available for downlo
 
 You will receive an email confirmation when the channel is published, and you can share the published channel with administrators at your facilities or the whole world: just copy the channel token and send it to them by email.
 
-   .. figure:: img/channel-pubblished-email.png
-      :alt: Confirmation email you will receive once channel is published.
+.. figure:: img/channel-pubblished-email.png
+   :alt: Confirmation email you will receive once channel is published.
 
-      Confirmation email you will receive once channel is published.
+   Confirmation email you will receive once channel is published.
 
 .. warning:: Remember to re-publish the channel each time you make changes or update resources. **The channel ID/token remains the same but administrators will need to import it again into Kolibri**, in order to make the changes and see the new content available on the devices in their facilities.
 
@@ -45,7 +45,7 @@ If the channel was previously submitted to the :ref:`Community Library <communit
    #. Click the :guilabel:`PUBLISH` button in the upper right corner of the channel page.
    #. In the **Publish channel** side panel, select **Publish draft channel**.
    #. Enter the **Version description** and click the :guilabel:`SAVE DRAFT` button.
-   #. When the draft is ready, click the |optionsVertical| (options) button and select **Copy token for draft channel**.
+   #. When the draft is ready, click the |optionsVertical| **More options** button and select **Copy token for draft channel**.
    #. In the **Preview your draft channel in Kolibri** window, copy the **Draft token** and import it into Kolibri to preview the draft.
 
    .. note:: The token of the final published channel is different from the draft token. Import the channel again with the final token after you publish the version.

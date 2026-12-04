@@ -16,27 +16,27 @@ You can open and explore all the channels in Kolibri Studio, but you will have m
    .. figure:: img/edit-channel-page-topbar.png
       :alt: 
 
-   a. |menu| Open sidebar button
+   a. |menu| **Menu** button, to open the sidebar
    #. Channel title
    #. |info| :ref:`View channel details <view_channel_details>`
    #. |edit| Edit channel details (available **only on your channels**)
-   #. :guilabel:`PUBLISH` button (if viewing your channel) or **View only** label
-   #. |optionsHorizontal| More channel options
+   #. :guilabel:`PUBLISH` button (if viewing your channel) or **View-only** label
+   #. |optionsHorizontal| **Options** button, with more channel options
 
 #. **Folder tree sidebar**
 
    .. figure:: img/edit-channel-page-sidebar.png
       :alt: 
 
-   g. |collapseAll| Collapse all opened folders
-   #. |myLocation| Expand to current folder location
-   #. |chevronRight| (unfold) or |chevronDown| (collapse) a |topic| folder
-   #. |optionsVertical| More folder options
+   g. |collapseAll| **Collapse all** - close all opened folders
+   #. |myLocation| **Expand to current folder location**
+   #. |chevronRight| Unfold or |chevronDown| collapse a |topic| folder
+   #. |optionsVertical| **Options** menu of a folder
    
 #. **Folders and resources panel** (for the currently selected folder)
    
    k. Breadcrumbs menu
-   l. |unchecked| Select all folders or resources in the folder
+   l. |unchecked| **Select all** folders or resources in the folder
    m. |list| Select the :ref:`View <adjust_view>` 
    n. :guilabel:`ADD` folders or resources 
    
@@ -47,11 +47,13 @@ You can open and explore all the channels in Kolibri Studio, but you will have m
 
    o. |dragVertical| Drag and drop to preferred location
    p. |unchecked| Select single folder or resource (to :ref:`edit, move, copy...<edit_content_tools>`)
-   q. |optionsVertical| More folder or resource options
+   q. |optionsVertical| **Options** menu of a folder or resource
    
    (bottom right corner)
 
-   r. |clipboard| Button to open the Studio :ref:`Clipboard <clipboard>`.
+   r. |clipboard| **Clipboard** button, to open the Studio :ref:`Clipboard <clipboard>`.
+
+.. note:: A folder with many resources shows its content in parts. Click the :guilabel:`SHOW MORE` button at the bottom of the panel to load more folders and resources.
 
 
 
@@ -94,26 +96,28 @@ There is no inherent restriction on the depth of folder trees or the number of r
 Adjust the view 
 ***************
 
-Use the **View** |list| button to select between *Default*, *Comfortable* or *Compact* view of the folder tree.
+Use the |list| **View** button to select between *Default view*, *Comfortable view* or *Compact view* of the folder tree.
 
-   .. figure:: img/topic-tree-view.png
-      :alt: You can toggle between the views
+.. figure:: img/topic-tree-view.png
+   :alt: You can toggle between the views
 
-      Toggle between different views of the folder tree.
+   Toggle between different views of the folder tree.
 
 
 Status indicators
 *****************
 
-While you import, upload or edit resources in your channels, you will see status indicators for folders and resources changes.
+While you import, upload or edit resources in your channels, you will see status indicators next to your folders and resources, in the folders and resources panel and in the folder tree sidebar. Hover over an icon to read its tooltip.
 
-   .. figure:: img/status-indicators.png
-      :alt: 
+.. figure:: img/status-indicators.png
+   :alt: 
 
-* |unpublishedResource| **Unpublished resource** status indicates that you have added new resources or folders to the channel since the last time it was published.
-* |unpublishedChange| **Unpublished change** status indicates that you have changed some resources' or folders' metadata since the last time it was published.
-* |warningIncomplete| **N incomplete resources** status indicates that some of the resources are missing the required metadata, and that you need to provide them before publishing. 
-* |error| **All N incomplete resources** status indicates that all resources in the folder are missing some required metadata, and that you need to provide them before publishing. 
+* |unpublishedResource| At the end of the row of a resource or folder, and next to a folder in the sidebar: it has been added since the channel was last published. The tooltip reads **Unpublished** (resource), **Unpublished folder**, or **Contains unpublished resources** (a folder that has new content).
+* |unpublishedChange| In the same places: it has been changed since the channel was last published. The tooltip reads **Updated since last publish**, **Folder has been updated since last publish**, or **Contains unpublished changes**. A folder with both new content and changes shows **Contains unpublished resources and changes**.
+* **Missing title** in red, next to a resource that has no title.
+* |error| A red icon next to the title of a resource or folder. The tooltip reads **Incomplete** when the resource or folder is missing required details, or **All N resources are incomplete and cannot be published** when none of the resources in a folder is complete. Provide the missing details before publishing.
+* An amber warning icon next to the title of a folder: some of its resources are incomplete. The tooltip reads **N resources are incomplete**.
+* |warningIncomplete| An amber number in the top bar of the channel, next to this icon: the total number of incomplete resources in the channel. Hover over it to read **N resources are incomplete**. It is shown only to users who can edit the channel.
 
 
 
@@ -133,7 +137,7 @@ To create one or more new folders in a channel, follow these steps.
 
 #. Click :guilabel:`ADD NEW FOLDER` button in the sidebar to add several folders at once.
 
-   .. tip:: Use the checkboxes on the left to select folders, edit and change details or metadata, or |close| buttons to delete folders in this same window. 
+   .. tip:: Use the checkboxes on the left to select folders, edit and change details or metadata, or |close| **Remove** buttons to remove folders in this same window. 
 
 #. Click the :guilabel:`FINISH` button to return to the main folder tree view.
 
@@ -151,9 +155,9 @@ Upload files
 
 ..  raw:: html
 
-    <iframe width="670" height="380" src="https://www.youtube-nocookie.com/embed/28Kk7D9Y3tY?rel=0&modestbranding=1&cc_load_policy=1&iv_load_policy=3" frameborder="0" allow="accelerometer; gyroscope" allowfullscreen></iframe><br /><br />
+    <iframe width="670" height="380" src="https://www.youtube-nocookie.com/embed/28Kk7D9Y3tY?rel=0&modestbranding=1&cc_load_policy=1&iv_load_policy=3" frameborder="0" allow="accelerometer; gyroscope" allowfullscreen></iframe>
 
-    Captions for the video are available in English, French and Arabic.      
+Captions for the video are available in English, French and Arabic.
 
 
 Studio currently supports the upload of the following file formats for individual learning resources:
@@ -169,7 +173,7 @@ Studio currently supports the upload of the following file formats for individua
 -  KPUB - HTML article (supported in Kolibri 0.20 and later)
 
 
-.. warning:: There is an initial storage limit of **500MB** for the files that you upload to Kolibri Studio. You can :ref:`keep track of the used storage <settings>`, and request more if necessary, from the **My Settings > Storage** page.
+.. warning:: There is an initial storage limit of **500MB** for the files that you upload to Kolibri Studio. You can :ref:`keep track of the used storage <settings>`, and request more if necessary, from the **Storage** tab of the **Settings** page.
 
 
 To upload individual learning resources into your channel, follow these steps.
@@ -185,11 +189,11 @@ To upload individual learning resources into your channel, follow these steps.
 
    .. note:: There is no general ideal size for each individual upload, and upload times and ideal number of resources per upload will largely depend on the available Internet connection.
 
-   The upload window is titled **Upload to** followed by the name of the folder, and lists the **Supported file types**. Studio checks each file before uploading it:
+   The **Upload files** window shows *Upload to* followed by the name of the folder in quotes, and lists the **Supported file types**. Studio checks each file before uploading it:
 
    * Files that are larger than **200MB** are not uploaded. Studio shows the **Max file size exceeded** message.
    * Files in an unsupported format, files that cannot be read (for example, a damaged video, audio or image file), and ZIP files that do not contain any HTML file, are not uploaded. Studio shows the **Unsupported files** message with the list of the supported file types.
-   * If the total size of the files is larger than your remaining storage space, none of the files are uploaded. Studio shows the **Not enough space** message with the size of the upload and the **Remaining storage**. You can request more space from the **My Settings > Storage** page.
+   * If the total size of the files is larger than your remaining storage space, none of the files are uploaded. Studio shows the **Not enough space** message with the size of the upload and the **Remaining storage**. You can request more space from the **Storage** tab of the **Settings** page.
 
 #. While uploading files, the system extracts some file information like filenames and thumbnails for videos. Once the upload is finished, you can adjust the title of the resource and :ref:`add captions to videos and audio files <captions>`.
 
@@ -200,7 +204,7 @@ To upload individual learning resources into your channel, follow these steps.
 
 #. Fill in the **Description** field and add the resource metadata. You can select the appropriate **Level**, **Category** and **Requirements**, and add tags manually to further describe the resource for the learners. All the metadata you add will be visible to learners on the resource cards in the Kolibri Library on their devices.
 
-   Refer to :ref:`Kolibri Content Library metadata <metadata>` section for the full list of levels and categories.
+   Refer to :ref:`Kolibri Library metadata <metadata>` section for the full list of levels and categories.
 
    .. figure:: img/resource-metadata.png
          :alt: 
@@ -221,7 +225,7 @@ To upload individual learning resources into your channel, follow these steps.
 
          Adjust the default completion criteria.
 
-#. You can also delete extracted thumbnails, generate (|generateThumbnail|) them from resources, or upload (|image|) your own. 
+#. You can also remove extracted thumbnails, generate them from resources with the |generateThumbnail| **Generate from file** button, or upload your own with the |image| **Upload image** button. 
 
    .. figure:: img/generate-thumbnails.png
          :alt: Generate thumbnails from resources.
@@ -241,10 +245,10 @@ To upload individual learning resources into your channel, follow these steps.
       
       You can select a **Special Permissions** license and customize the description, in cases where the available licenses do not match the resources permissions.
 
-         .. figure:: img/add-special-permissions.png
-               :alt: 
+      .. figure:: img/add-special-permissions.png
+            :alt: 
 
-               Add Special Permissions license.
+            Add Special Permissions license.
 
 #. Click the :guilabel:`FINISH` button to return to the main folder tree view.
 
@@ -258,7 +262,7 @@ After the upload, the resource file is displayed in the **Files** section at the
 
 To replace or download the file, follow these steps.
 
-#. Click the |optionsHorizontal| (options) button next to the file.
+#. Click the |optionsHorizontal| **Options** button next to the file.
 #. Select **Replace file** to upload a new file instead of the current one, or **Download** to save the file to your device.
 
 To add captions to a video or an audio file, see :ref:`Add captions and subtitles <captions>`.
@@ -441,26 +445,24 @@ To create an exercise, follow these steps.
 
          Exercise Questions tab options.
 
-#. Click the :guilabel:`NEW QUESTION` button to add a new question to the exercise. Question editor field offers similar options as a basic text editor. You can format the text to be bold, add image files, undo and redo actions.
-
-   .. tip:: You can resize images by selecting them and dragging the corners to achieve the desired size.
+#. Click the :guilabel:`NEW QUESTION` button to add a new question to the exercise. Type the question in the text editor field. The toolbar above the field lets you format the text and insert images and math formulas (see :ref:`question_editor`).
 
 #. Click the :guilabel:`NEW ANSWER` button to add answer(s) to the question. Answer editor field offers the same formatting options as the question editor. 
 
    Keep clicking the :guilabel:`NEW ANSWER` button to add as many answers as you want for the single and multiple selection types of questions.
 
-      .. warning:: Remember to activate the radio button for the correct answer. You can easily distinguish the correct answer by the green highlight and green left border, from the incorrect answers that have only the red border. 
+   .. warning:: Remember to activate the radio button for the correct answer. You can easily distinguish the correct answer by the green highlight and green left border, from the incorrect answers that have only the red border. 
 
 #. Click the :guilabel:`NEW HINT` to add hints for the question. Hint editor field offers the same formatting options as the question and answer editors.
 
    Keep clicking the :guilabel:`NEW HINT` button to add as many hints as you want for the question.
 
-      .. tip:: You can delete and reorder answers and hints with the |chevronUp|, |chevronDown| and |close| icons in the upper right corner.
+   .. tip:: You can delete and reorder answers and hints with the |chevronUp| **Move up**, |chevronDown| **Move down** and |close| **Delete** buttons in the upper right corner.
 
-      .. figure:: img/reorder-answers.png
-            :alt: Reorder questions, answers and hints.
+   .. figure:: img/reorder-answers.png
+         :alt: Reorder questions, answers and hints.
 
-            Reorder questions, answers and hints.
+         Reorder questions, answers and hints.
 
 #. Use the **Related** tab to :ref:`recommend previous and next steps <related_resources>` for the learner:
 
@@ -478,6 +480,43 @@ To create an exercise, follow these steps.
 
 #. Click the :guilabel:`FINISH` button to return to the main folder tree view.
 
+.. _question_editor:
+
+Use the text editor for questions, answers and hints
+****************************************************
+
+The question, answer and hint fields use the same text editor. Click in a field to see its toolbar. If the window is narrow, the tools that do not fit are in the **More** menu at the end of the toolbar.
+
+.. TODO(screenshot): Questions tab with the text editor toolbar.
+
+The toolbar offers, among others:
+
+* **Undo** and **Redo**
+* the **Format** menu (**Normal**, **Small**, **Header 1**, **Header 2**, **Header 3**) and the **Strong**, **Italic**, **Underline** and **Strikethrough** styles
+* **Bullet list** and **Numbered list**
+* **Subscript** and **Superscript**
+* **Clear formatting**, to remove the formatting from the selected text
+* **Copy** and **Paste**. You can paste text copied from other applications, for example Microsoft Word. Use the **Paste without formatting** option of the paste menu to paste only the text.
+
+Insert an image
+^^^^^^^^^^^^^^^
+
+#. Click the **Insert image** button in the toolbar.
+#. In the **Upload image** window, drag and drop an image or click the **Select file** button. The window lists the supported file types.
+#. Optionally, describe the image in the **Alt text (Optional)** field. The alt text lets learners who cannot see the image answer the question, and it is displayed if the image cannot be loaded.
+#. Click the :guilabel:`INSERT` button.
+
+Studio shows an error if the file type is not supported, the file is too large, or there is not enough storage space left for it.
+
+To change an image, select it and click its edit button. In the **Edit image** window you can replace the file, change the alt text and click :guilabel:`SAVE`, or click :guilabel:`REMOVE` to delete the image. You can also resize an image by selecting it and dragging its resize handle.
+
+Insert a math formula
+^^^^^^^^^^^^^^^^^^^^^
+
+#. Click the **Math formula** button in the toolbar. The **Special Characters** window opens with a math editor field.
+#. Type the formula in the field, or click the symbols below it. The symbols are grouped, for example Basic, Advanced, Logic, Geometry and Sets.
+#. Click the :guilabel:`INSERT` button.
+
 .. _import_content:
 
 
@@ -489,9 +528,11 @@ To import folders or resources from other channels, either those that you publis
 #. Click the :guilabel:`ADD` button.
 #. Select **Import from channels** option. 
 
-#. Select the resources you want from **Import from other channels** dialog. This window will display all the channels that you can import resources from. You can select the whole folders or individual resources to import. The total size and number of the resources you are importing is displayed in the summary at the bottom of the dialog.
+#. The **Import from other channels** window shows the channels that you can import resources from, on cards. Use the **Channels** dropdown to switch between the **Kolibri Library**, **My Channels**, **Starred** and **View-Only** channels, and the language dropdown to show only channels in a specific language. Use the page numbers at the bottom to move between pages of channels.
 
-#. Use the search field to look for a specific folder or resource among the available channels, and activate the checkbox .
+#. Click a channel card to open the channel, and browse its folders. Select the whole folders or individual resources to import. The number of the resources you are importing is displayed in the summary at the bottom of the window.
+
+#. Or use the search field at the top of the window to look for a specific folder or resource among the available channels, and select the checkbox of the resources you want to import (see :ref:`search_import`).
 
    .. figure:: img/import-search.png
       :alt: Import resources from Channels with Search option.
@@ -507,6 +548,74 @@ To import folders or resources from other channels, either those that you publis
    .. tip:: Remember to :ref:`publish the channel <publish_channel>` each time you make changes or updates to channel resources.
       
 
+.. _search_import:
+
+Search and filter when importing
+********************************
+
+Type a word or phrase in the **Search for resources…** field and click the :guilabel:`SEARCH` button. The window shows the number of results for your search, and you can choose the number of **Results per page**. Select the checkboxes of the folders and resources you want to import. Click the *Back to browse* link to return to the list of channels.
+
+Use the **Filter options** panel to narrow the results:
+
+* **Channels**: select the **Channel type** (for example **Kolibri Library** or **My Channels**), and then one or more channels in **Channel/source**.
+* **Hide folders** to show only resources, and **Show assessments only**.
+* **Show resources for coaches**.
+* **Format**, **Languages** and **License** to select one or more values.
+* **Added after** to show only resources added after the date you select.
+
+The filters you use appear as chips above the results. Click the *Clear all* link to remove all of them.
+
+.. _saved_searches:
+
+Save a search
+^^^^^^^^^^^^^
+
+If you often look for the same resources, you can save the search together with its filters.
+
+#. Click the *Save search* link next to the number of results. Studio shows the message **Search saved**.
+#. To use the search later, click the *View saved searches* link above the search field. The **Saved searches** window lists your searches with the time they were saved and the number of filters of each of them. Click the name of a search to run it again. Click :guilabel:`CLOSE` to close the window.
+#. To remove a search, click the |close| **Delete** button next to it, and click :guilabel:`DELETE` in the **Delete saved search** window to confirm.
+
+The *View saved searches* link is not available until you have saved a search.
+
+.. _search_recommendations:
+
+Use recommendations to find resources
+*************************************
+
+When you import resources into a folder of your channel, the **Import from other channels** window can suggest resources from the Kolibri Library that might be relevant for that folder. The recommendations are based on the titles and descriptions of the folder you are importing into and the folders above it in your channel.
+
+The recommended resources are shown in a panel titled "These resources might be relevant to" followed by the name of the folder. On a wide screen the panel is next to the list of channels and search results, on a narrow screen it is shown below them.
+
+.. TODO(screenshot): Import from channels window with the recommendations panel.
+
+Each recommended resource is shown on a card with the learning activity icon, the title, the name of the channel it belongs to and, if available, a thumbnail. On the card you can:
+
+* click the card to preview the resource
+* select the checkbox to add the resource to the resources you are importing, in the same way as any other resource (see :ref:`import_content`)
+* click the |openNewTab| **Go to location** button to open the resource in its channel, in a new browser tab
+* click the |thumbDown| **Mark as not relevant** button if the recommendation is not useful
+
+Click the *About recommendations* link above the cards to read how the recommendations work. 
+
+At the end of the list you may see further links:
+
+* *View more* shows more recommended resources.
+* *Show other recommendations* or *Show other resources anyway* load resources that are less likely to be relevant. Studio shows these links with a message, for example when there are no direct matches.
+* *Try again* appears with the message "There was a problem showing these resources", if the recommendations could not be loaded.
+
+.. _recommendations_feedback:
+
+Give feedback about a recommendation
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Your feedback helps Learning Equality to improve the recommendations.
+
+#. Click the |thumbDown| **Mark as not relevant** button on the card. Studio shows the message "Thank you! Your feedback will help us improve our recommendations."
+#. To say why the resource is not relevant, click the **Give feedback** button in the message.
+#. In the **Give feedback** window, check all the reasons that apply. For example, the resource is not suitable for the curriculum you are using, is too advanced or too basic for the learners, or you already used it in your channel. If you check **Other**, type your reason in the **Enter your feedback** field.
+#. Click the :guilabel:`SUBMIT` button. Click :guilabel:`CANCEL` to close the window without sending the reasons.
+
 .. _clipboard:
 
 
@@ -521,9 +630,9 @@ Another option for copying resources between channels is to use the **Clipboard*
    Open the clipboard sidebar.
 
 
-* Click the |clipboard| button at the right bottom corner of the page to open the clipboard sidebar.
-* Select a resource and use the buttons |edit| to edit, |move| move, and |remove| delete resources from the clipboard.
-* Or click the |optionsHorizontal| button to access the menu and manage each resource without selecting it.
+* Click the |clipboard| **Clipboard** button at the right bottom corner of the page to open the clipboard sidebar.
+* Select a resource and use the |edit| **Edit**, |move| **Move** and |remove| **Delete** buttons to edit, move and delete resources in the clipboard.
+* Or click the |optionsHorizontal| **Options** button to access the menu and manage each resource without selecting it.
 
 .. figure:: img/clipboard-options.png
    :alt: 
@@ -537,11 +646,11 @@ To import resources into clipboard, follow these steps
 
 1. Open the channel that contains folders or resources you wish to import.
 2. Select the folders or resources to copy.
-3. Use the |clipboard| button from the :ref:`Edit folders and resources tools <edit_content_tools>`
+3. Use the |clipboard| **Copy to clipboard** button from the :ref:`Edit folders and resources tools <edit_content_tools>`
    
    OR
    
-   Click the |optionsVertical| and select to **Copy to clipboard** option. 
+   Click the |optionsVertical| **Options** button and select **Copy to clipboard**. 
 
    .. figure:: img/copy-to-clipboard.gif
       :alt:  
@@ -558,11 +667,11 @@ To import resources from clipboard, follow these steps
 
    OR
 
-   Select a resource and use the |move| (move) button in the clipboard toolbar.
+   Select a resource and use the |move| **Move** button in the clipboard toolbar.
       
    OR
 
-   Click the |optionsVertical| and select to **Make a copy** option. 
+   Click the |optionsVertical| **Options** button and select **Make a copy**. 
 
    .. warning:: This action will **move** the resources from the clipboard to the destination channel. If you want to maintain the resources in the clipboard available for import in your other channels, you will need to make a copy first. 
 
@@ -579,7 +688,7 @@ Sync imported resources
 
 Resources imported from other channels can change over time. Use the **Sync** option to update any imported resources with their original source resources. You can choose which features to update: files, resource details, titles and descriptions, and assessment details. To sync imported resources follow these steps.
 
-1. Click the |optionsHorizontal| button in the topbar and select to **Sync resources** option.
+1. Click the |optionsHorizontal| **Options** button in the topbar and select **Sync resources**.
 2. In the **Sync resources** window, select what you want to update, and click the :guilabel:`CONTINUE` button. The button is active only after you select at least one option.
 
    * **Files**: update all files, including thumbnails, subtitles, and captions
@@ -604,21 +713,21 @@ Edit folders and resources tools
 
 When you select a folder or a resource, you will see a toolbar that contains the following options:
 
-   a. |edit| :ref:`Edit details <edit_content>`
-   b. |move| :ref:`Move <move_content>`
-   c. |clipboard| :ref:`Copy to clipboard <copy_content>`
-   d. |copy| :ref:`Make a copy <copy>`
-   e. |sort| :ref:`Sort alphabetically <sort_content>`
-   f. |remove| :ref:`Remove <delete_content>`
-   g. |language| :ref:`Edit language <quick_edit>`
-   h. |categories| :ref:`Edit categories <quick_edit>`
-   i. |levels| :ref:`Edit levels <quick_edit>`
-   j. |activities| :ref:`Edit learning activities <quick_edit>`
-   k. |attribution| :ref:`Edit source <quick_edit>`
-   l. |audience| :ref:`Edit audience <quick_edit>`
-   m. |lesson| :ref:`Edit requirements <quick_edit>`
+a. |edit| :ref:`Edit details <edit_content>`
+b. |move| :ref:`Move <move_content>`
+c. |clipboard| :ref:`Copy to clipboard <copy_content>`
+d. |copy| :ref:`Make a copy <copy>`
+e. |sort| :ref:`Sort alphabetically <sort_content>`
+f. |remove| :ref:`Remove <delete_content>`
+g. |language| :ref:`Edit language <quick_edit>`
+h. |categories| :ref:`Edit categories <quick_edit>`
+i. |levels| :ref:`Edit levels <quick_edit>`
+j. |activities| :ref:`Edit learning activities <quick_edit>`
+k. |attribution| :ref:`Edit source <quick_edit>`
+l. |audience| :ref:`Edit audience <quick_edit>`
+m. |lesson| :ref:`Edit requirements <quick_edit>`
 
-Hover over a button to see its name. The buttons that do not fit in the toolbar are available in the |optionsVertical| (more) menu.
+Hover over a button to see its name. The buttons that do not fit in the toolbar are available in the |optionsVertical| **Options** menu.
 
 .. _edit_content:
 
@@ -628,7 +737,7 @@ Edit details
 
 To edit details for each folder/subfolder or individual resource, follow these steps.
 
-#. Click the |optionsVertical| (options) button and select **Edit details** option. 
+#. Click the |optionsVertical| **Options** button and select **Edit details**. 
 
    **OR** 
    
@@ -655,7 +764,7 @@ Edit details of several folders and resources
 
 You can change the details of several folders and resources at once in the **Edit details** window.
 
-#. Use the checkboxes to select the folders and resources, click the |edit| (edit) button, or right-click one of the selected folders or resources and select **Edit details**.
+#. Use the checkboxes to select the folders and resources, click the |edit| **Edit details** button, or right-click one of the selected folders or resources and select **Edit details**.
 #. The window opens with all the selected folders and resources listed on the left, and all of them checked. The banner at the top of the form shows how many folders and resources you are editing, for example **Editing details for 0 folders, 3 resources**.
 #. Clear the checkbox of the folders and resources you do not want to change, or use the **Select all** checkbox to check all of them again. You can edit a single folder or resource, a pair of them, or any other group: only the checked ones are changed when you edit a field.
 #. Make the changes in the form, for example **Tags**, the **Completion** options, the **Language** and **Visible to** fields under **Audience**, or the **Author**, **Provider**, **Aggregator**, **License** and **Copyright holder** fields under **Source**. The **Language** field shows the hint **Leave blank to use the folder language**.
@@ -695,7 +804,7 @@ Set visibility by role
 
 Content visibility determines the type of Kolibri users that can see whole folders, subfolders or single resources. You have the option to leave the default option of visibility for *Anyone*, or set it so it's visible only to *Coaches* (teachers, facilitators, administrators).
 
-To set a folder, subfolder or a single resource as a **Coach support resource**, follow these steps.
+To make a folder, subfolder or a single resource visible only to coaches, follow these steps.
 
 #. Scroll down the **Details** tab to find the **Audience** heading.
 
@@ -708,12 +817,12 @@ To set a folder, subfolder or a single resource as a **Coach support resource**,
 
 #. Click the :guilabel:`FINISH` button return to the main folder tree view. 
 
-Folders or resources that are set to be visible only to coaches will be marked with the |coachContent| icon inside the channel on Studio, and in the **Learn** page in Kolibri.
+Folders or resources that are set to be visible only to coaches will be marked with the |coachContent| **Resource for coaches** icon inside the channel on Studio, and in the **Learn** page in Kolibri.
 
-   .. figure:: img/coach-resource2.png
-            :alt: Resource visible only to coaches in Kolibri Learn page.
+.. figure:: img/coach-resource2.png
+         :alt: Resource visible only to coaches in Kolibri Learn page.
 
-            Resource visible only to coaches in Kolibri Learn page.           
+         Resource visible only to coaches in Kolibri Learn page.           
 
 
 .. _move_content:
@@ -724,11 +833,11 @@ Move
 
 To move folders or resources from one location to another, follow these steps.
 
-#. Use the checkbox to select the folder or individual resource and click the |move| (move)button.
+#. Use the checkbox to select the folder or individual resource and click the |move| **Move** button.
 
    **OR**
 
-   Click the |optionsVertical| (options) button and select **Move** option. 
+   Click the |optionsVertical| **Options** button and select **Move**. 
 
    **OR** 
    
@@ -738,7 +847,7 @@ To move folders or resources from one location to another, follow these steps.
 
    Directly drag and drop the resource to the destination folder or subfolder. |br|
 
-#. Select the desired location in the **Moving...** window.
+#. Select the desired location in the window titled **Move N folders, N resources into:**, where N is the number of folders and resources you selected.
 #. Click the button :guilabel:`MOVE HERE` or :guilabel:`CANCEL` to exit without moving.
 
 .. _copy:
@@ -747,15 +856,15 @@ To move folders or resources from one location to another, follow these steps.
 Make a copy
 ***********
 
-Use the checkbox to select the folder or individual resource and click the |copy| (copy) button.
+Use the checkbox to select the folder or individual resource and click the |copy| **Make a copy** button.
 
-   **OR**
+**OR**
 
-   Click the |optionsVertical| (options) button and select **Make a copy** option. 
+Click the |optionsVertical| **Options** button and select **Make a copy**. 
 
-   **OR** 
-   
-   Right-click the resource or folder itself and select **Make a copy**. 
+**OR** 
+
+Right-click the resource or folder itself and select **Make a copy**. 
 
 
 .. _sort_content:
@@ -768,11 +877,11 @@ Use this option to sort folders and resources by title, in alphabetical order. I
 
 #. Open the folder that contains the folders and resources you want to sort.
 #. Use the checkboxes to select the folders and resources you want to sort, or select the **Select all** checkbox to sort the whole content of the folder.
-#. Click the |sort| (sort alphabetically) button in the toolbar.
+#. Click the |sort| **Sort alphabetically** button in the toolbar.
 
    **OR**
 
-   Click the |optionsVertical| (more) button in the toolbar and select the **Sort alphabetically** option.
+   Click the |optionsVertical| **Options** button in the toolbar and select **Sort alphabetically**.
 
 .. TODO(screenshot): Toolbar with selected resources and the Sort alphabetically button.
 
@@ -809,7 +918,7 @@ Apply details from a folder
 
 When you add folders or resources to a folder, Studio can give them the details already set for that folder or for the folders above it. This happens when you create a new folder, upload files, copy or move folders or resources to the folder, or import resources from other channels, and the folder has categories, levels, requirements or a language set.
 
-Studio opens the **Apply details from the folder** window, which lists the details found.
+Studio opens the window titled **Apply details from the folder** followed by the folder name, which lists the details found.
 
 #. Under **Select details to add**, keep selected the details you want to add to the new folders and resources. The window lists the **Categories**, **Levels** and **Requirements**, and the **Language** under **Update language**.
 #. Optionally, select **Don't ask me about this folder again**. All future additions to this folder will have the selected details by default, and the window will not open again for it.
@@ -826,20 +935,20 @@ Remove and restore
 
 * To **remove** folder, subfolder or a resource from the channel, follow these steps.
 
-   * Use the checkbox to select the folder or individual resource and click the |remove| (remove) button.
+  * Use the checkbox to select the folder or individual resource and click the |remove| **Remove** button.
 
-      **OR**
+    **OR**
 
-   * Click the |optionsVertical| (options) button and select **Remove** option. 
+  * Click the |optionsVertical| **Options** button and select **Remove**. 
 
-      **OR** 
-      
-   * Right-click the resource or folder itself and select **Remove**. |br|
+    **OR** 
+
+  * Right-click the resource or folder itself and select **Remove**. |br|
 
 * To **restore** deleted folder, subfolder or a resource, follow these steps.
 
-   1. Click the |optionsHorizontal| (options) button in the topbar and select **Open trash** option.
-   #. Select the checkbox of the folders, subfolder or a resource you want to restore from the **Trash** window.
+  1. Click the |optionsHorizontal| **Options** button in the topbar and select **Open trash**.
+  #. Select the checkbox of the folders, subfolder or a resource you want to restore from the **Trash** window.
 
-   #. Click the :guilabel:`RESTORE` button to restore them to their original position, or :guilabel:`DELETE` to permanently delete them.
-   #. Click the |close| (close) button to return to the folder tree view and remember to publish the changes to the channel.
+  #. Click the :guilabel:`RESTORE` button to restore them to their original position, or :guilabel:`DELETE` to permanently delete them.
+  #. Click the |close| **Close** button to return to the folder tree view and remember to publish the changes to the channel.

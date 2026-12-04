@@ -27,11 +27,11 @@ You can submit a channel if you can edit it and it is published to Studio. Publi
 #. Open the channel, click the :guilabel:`SHARE` button, and select **Submit to Community Library**.
 #. Read the information and the **Criteria for submitting to the Community Library** (click the *View criteria* link). Before you submit, check that:
 
-   * **Licensing** - the resources are openly licensed or in the public domain.
+   * **License** - the resources are openly licensed or in the public domain.
    * **Offline use** - the resources work without an Internet connection.
-   * **Authorship** - each resource has an author listed.
+   * **Attribution** - each resource has an author listed.
    * **Quality** - someone on your team or in your organization has reviewed the channel.
-   * **Channel info** - the title, description, thumbnail, language, category and level are filled in.
+   * **Channel information** - the title, description, thumbnail, language, category and level are filled in.
 
 #. Review the **license check**. Studio shows **License check passed.** or **Incompatible licenses detected.** with the resources concerned. You cannot submit the channel until incompatible licenses are resolved.
 #. If **Special Permissions licenses detected** is shown, check each listed permission to confirm you have the right to distribute these resources via Kolibri.
